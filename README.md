@@ -1,5 +1,8 @@
 # Reclaim
 
+A private, **on-device AI** screen-time coach: Gemma runs entirely on the phone while a custom Kotlin AccessibilityService freezes your worst apps during doom-scroll hours. Zero servers, zero API cost, works in airplane mode — nothing ever leaves the device.
+
+
 A private AI screen-time coach for Android — on-device Gemma 3, zero
 servers, and an accessibility-powered app freezer that holds the line.
 
